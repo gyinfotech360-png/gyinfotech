@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E8EEF5" />
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B1F4B" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B1F4B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CBD5E1" />
+      <stop offset="30%" stop-color="#F8FAFC" />
+      <stop offset="55%" stop-color="#94A3B8" />
+      <stop offset="80%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+    <linearGradient id="steelVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="50%" stop-color="#CBD5E1" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="45%" stop-color="#EAB308" />
+      <stop offset="100%" stop-color="#A16207" />
+    </linearGradient>
+    <linearGradient id="navyPlastic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="60%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#1E3A8A" />
+    </linearGradient>
+    <linearGradient id="tealPlastic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="coralPlastic" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#BE123C" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B47B48" />
+      <stop offset="50%" stop-color="#8D582E" />
+      <stop offset="100%" stop-color="#6B3F1E" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)" />
+  <ellipse cx="240" cy="306" rx="145" ry="22" fill="url(#floorShadow)" />
+  
+    <g transform="translate(75, 50)">
+      <path d="M35 80 L145 80 L130 220 Q90 230 50 220 Z" fill="url(#navyPlastic)"/>
+      <ellipse cx="90" cy="80" rx="56" ry="12" fill="#3B82F6" stroke="#DBEAFE" stroke-width="3"/>
+      <path d="M34 80 Q90 15 146 80" fill="none" stroke="#94A3B8" stroke-width="6"/>
+      <path d="M165 135 L305 135 L285 220 Q235 230 185 220 Z" fill="url(#coralPlastic)"/>
+      <ellipse cx="235" cy="135" rx="72" ry="14" fill="#FB7185" stroke="#FFF1F2" stroke-width="3"/>
+    </g>
+</svg>

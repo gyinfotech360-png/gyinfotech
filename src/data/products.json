@@ -1,0 +1,542 @@
+[
+  {
+    "category": "Footwear",
+    "categoryImage": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Men-s-slippers/main/msm-Men%27s%20slippers.webp",
+    "items": [
+      {
+        "name": "Men's slippers",
+        "description": "Durable everyday rubber & EVA slippers from trusted brands like Walkaroo, VKC, Paragon, and Pride.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Men-s-slippers/main/msm-Men%27s%20slippers.webp"
+      },
+      {
+        "name": "Women's slippers",
+        "description": "Comfortable cushioned straps and anti-skid soles from VKC, Walkaroo, and Paragon for daily wear.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Women-s-slippers/main/msm-Women%27s%20slippers.webp"
+      },
+      {
+        "name": "Kids' footwear",
+        "description": "Lightweight, playful sandals and Velcro shoes built for active school and play hours.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-Kids-footwear/main/msm-Kids%27%20footwear.webp"
+      },
+      {
+        "name": "Sports shoes",
+        "description": "Breathable mesh running and walking shoes including Air series with cushioned soles.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-Sports-shoes/main/msm-Sports%20shoes.webp"
+      },
+      {
+        "name": "Sandals",
+        "description": "Sturdy daily-use sandals with adjustable straps from Paragon, Pride, and Walkaroo.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-Sandals/main/msm-Sandals.webp"
+      },
+      {
+        "name": "Casual shoes",
+        "description": "Smart slip-ons and canvas casuals ideal for travel, college, and weekend outings.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-Casual-shoes/main/msm-Casual%20shoes.webp"
+      }
+    ]
+  },
+  {
+    "category": "Plastic Household Items",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm--Buckets/main/msm-%20Buckets.webp",
+    "items": [
+      {
+        "name": "Buckets",
+        "description": "Heavy-duty virgin plastic buckets in 10L, 16L, and 20L sizes with sturdy handles.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm--Buckets/main/msm-%20Buckets.webp"
+      },
+      {
+        "name": "Basins",
+        "description": "Wide multipurpose washing and kitchen prep basins in bright, durable finishes.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-Basins/main/msm-Basins.webp"
+      },
+      {
+        "name": "Tubs",
+        "description": "Deep oval and round household tubs for laundry soaking and water storage.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-tubs/main/msm-tubs.webp"
+      },
+      {
+        "name": "Mugs",
+        "description": "Ergonomic fluted bath mugs designed to match our household bucket sets.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-mugs/main/msm-mugs.webp"
+      },
+      {
+        "name": "Jugs",
+        "description": "Clear and tinted unbreakable water jugs with snug lids and smooth pouring spouts.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-jugs/main/msm-jugs.webp"
+      },
+      {
+        "name": "Laundry baskets",
+        "description": "Ventilated tall laundry hampers with lids to keep family clothes neatly sorted.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm-Laundry-baskets/main/msm-Laundry%20baskets.webp"
+      },
+      {
+        "name": "Storage baskets",
+        "description": "Stackable perforated baskets for organizing groceries, toys, and wardrobe items.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm/main/msm-Storage%20baskets.webp"
+      },
+      {
+        "name": "Trays",
+        "description": "Grip-edge serving trays for tea, coffee, and snacks in assorted sizes.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm/main/msm-Trays.webp"
+      },
+      {
+        "name": "Plastic chairs",
+        "description": "Weather-resistant moulded armchairs built for balconies, halls, and gatherings.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm/main/msm-Plastic%20chairs.webp"
+      },
+      {
+        "name": "Stools",
+        "description": "Strong stackable bath and kitchen stools with anti-slip feet.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm/main/msm-Stools.webp"
+      },
+      {
+        "name": "Pedal dustbin",
+        "description": "Hygienic hands-free foot-pedal waste bins for kitchens and bathrooms.",
+        "image": "/images/items/pedal-dustbin.svg"
+      },
+      {
+        "name": "Water cans",
+        "description": "Food-grade 10L and 20L drinking water cans with tap and carry grip options.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm-/main/msm-Water%20cans.webp"
+      },
+      {
+        "name": "Storage jars",
+        "description": "Airtight transparent pantry jars for pulses, rice, snacks, and spices.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm-/main/msm-Storage%20jars.webp"
+      },
+      {
+        "name": "Kudam (pots)",
+        "description": "Traditional South Indian style sturdy plastic water kudam pots for daily water carrying.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm-/main/msm-Kudam%20(pots).webp"
+      },
+      {
+        "name": "Baby bath tub",
+        "description": "Contoured, smooth-edged infant bath tub with gentle support for safe bathing.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm-/main/msm-Baby%20bath%20tub.webp"
+      }
+    ]
+  },
+  {
+    "category": "Furniture & Racks",
+    "categoryImage": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Wooden-finish%20multi-tier%20racks.webp",
+    "items": [
+      {
+        "name": "Wooden-finish multi-tier racks",
+        "description": "Versatile 3-tier and 4-tier wooden-finish shelf racks for living rooms and kitchens.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Wooden-finish%20multi-tier%20racks.webp"
+      },
+      {
+        "name": "Shoe racks",
+        "description": "Compact multi-level entryway shoe organizers keeping footwear dust-free and tidy.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Shoe%20racks.webp"
+      },
+      {
+        "name": "Metal stands",
+        "description": "Powder-coated tubular steel stands for kitchen appliances, vessels, and utility storage.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Metal%20stands.webp"
+      },
+      {
+        "name": "Plastic stands",
+        "description": "Easy-assemble modular plastic corner and fruit-vegetable stands.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Plastic%20stands.webp"
+      },
+      {
+        "name": "Baby rocker",
+        "description": "Padded baby bouncer and rocker with soothing tilt and safety harness.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm./main/msm-Baby%20rocker.webp"
+      }
+    ]
+  },
+  {
+    "category": "Bedding & Mattresses",
+    "categoryImage": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Rolled%20mattresses.webp",
+    "items": [
+      {
+        "name": "Rolled mattresses",
+        "description": "Compact foldable and rolled foam mattresses ideal for guests, hostels, and bedrooms.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Rolled%20mattresses.webp"
+      },
+      {
+        "name": "Pillows",
+        "description": "Soft microfibre and cotton-filled sleeping pillows for restful neck support.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Pillows.webp"
+      },
+      {
+        "name": "Cushions",
+        "description": "Plump sofa and diwan cushions with vibrant, washable fabric covers.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Cushions.webp"
+      },
+      {
+        "name": "Baby beds",
+        "description": "Soft quilted infant mattress sets with bolsters and protective mosquito net.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Baby%20beds.webp"
+      },
+      {
+        "name": "Baby nests",
+        "description": "Cozy padded newborn sleeper nests offering snug perimeter support.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Baby%20nests.webp"
+      },
+      {
+        "name": "Feeding pillows",
+        "description": "Ergonomic C-shaped nursing pillows crafted with breathable cotton fabric.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm_/main/msm-Feeding%20pillows.webp"
+      }
+    ]
+  },
+  {
+    "category": "Steel & Stainless Steel Vessels",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Tiffin%20carriers.webp",
+    "items": [
+      {
+        "name": "Tiffin carriers",
+        "description": "Classic 3-tier and 4-tier mirror-finish stainless steel tiffin carriers with locking clips.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Tiffin%20carriers.webp"
+      },
+      {
+        "name": "Lunch boxes",
+        "description": "Leak-resistant steel lunch boxes for school and office meals.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Lunch%20boxes.webp"
+      },
+      {
+        "name": "Milk cans",
+        "description": "Traditional heavy-gauge stainless steel thooku milk cans with tight-fitting lids.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Milk%20cans.webp"
+      },
+      {
+        "name": "Kettles",
+        "description": "Sturdy stovetop stainless steel tea and water kettles with cool-touch handles.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Kettles.webp"
+      },
+      {
+        "name": "Dabara sets",
+        "description": "Authentic South Indian stainless steel filter coffee tumbler and dabara bowl sets.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Dabara%20sets.webp"
+      },
+      {
+        "name": "Kadai",
+        "description": "Heavy-bottom stainless steel kadai pans with sturdy riveted side handles.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Kadai.webp"
+      },
+      {
+        "name": "Plates",
+        "description": "Mirror-polished stainless steel dinner plates and compartmentalized thali trays.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Plates.webp"
+      },
+      {
+        "name": "Steel containers",
+        "description": "Nested airtight stainless steel dabba containers for groceries and snacks.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm/main/msm-Steel%20containers.webp"
+      }
+    ]
+  },
+  {
+    "category": "Kitchen Appliances & Cookware",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Pressure%20cookers.webp",
+    "items": [
+      {
+        "name": "Hot-box / casserole sets",
+        "description": "Double-walled insulated casserole sets keeping idlis, rotis, and rice warm for hours.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Hot-box.webp"
+      },
+      {
+        "name": "Pressure cookers",
+        "description": "ISI-certified stainless steel and aluminium pressure cookers in 2L to 7.5L capacities.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Pressure%20cookers.webp"
+      },
+      {
+        "name": "Gas stoves",
+        "description": "2-burner and 3-burner stainless and toughened-glass gas stoves with brass burners.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Gas%20stoves.webp"
+      },
+      {
+        "name": "Mixer jars",
+        "description": "Replacement and spare stainless steel wet, dry, and chutney mixer grinder jars.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Mixer%20jars.webp"
+      },
+      {
+        "name": "Kitchen cookware",
+        "description": "Non-stick tawas, frying pans, and saucepans with induction-friendly bases.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm-/main/msm-Kitchen%20cookware.webp"
+      }
+    ]
+  },
+  {
+    "category": "Flasks & Bottles",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm1/main/msm-Water%20bottles.webp",
+    "items": [
+      {
+        "name": "Water bottles",
+        "description": "BPA-free fridge and everyday plastic water bottles in family pack sets.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm1/main/msm-Water%20bottles.webp"
+      },
+      {
+        "name": "Steel bottles",
+        "description": "Rust-proof single-wall stainless steel bottles for school, gym, and travel.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm1/main/msm-Steel%20bottles.webp"
+      },
+      {
+        "name": "Insulated flasks",
+        "description": "Double-wall vacuum thermosteel flasks keeping tea, coffee, or water hot or cold.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm1/main/msm-Insulated%20flasks.webp"
+      },
+      {
+        "name": "Kids' bottles",
+        "description": "Colorful spill-proof sipper and straw water bottles with cheerful prints.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm1/main/msm-kids%20water%20bottle.png"
+      }
+    ]
+  },
+  {
+    "category": "Toys & Gifts",
+    "categoryImage": "https://raw.githubusercontent.com/gyinfotech360-png/msm-teddy/main/msm-teddy.png",
+    "items": [
+      {
+        "name": "Teddy bears and soft toys",
+        "description": "Huggable, plush teddy bears and soft animal toys in multiple sizes.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-teddy/main/msm-teddy.png"
+      },
+      {
+        "name": "Remote control cars",
+        "description": "Rechargeable high-speed RC racing and stunt cars for kids.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-remote/main/msm-remote.webp"
+      },
+      {
+        "name": "Excavator toy",
+        "description": "Movable-arm construction JCB and excavator toy trucks for imaginative play.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Excavator-toy/main/msm-Excavator%20toy.webp"
+      },
+      {
+        "name": "Musical rabbit toy",
+        "description": "Light-up musical dancing rabbit and interactive toddler toys.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Musical-rabbit-toy/main/msm-Musical%20rabbit%20toy.webp"
+      },
+      {
+        "name": "Water guns (pichkari)",
+        "description": "High-pressure tank water guns and festive pichkaris for outdoor fun.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Water-guns-pichkari-/main/msm-Water%20guns%20(pichkari).webp"
+      },
+      {
+        "name": "Balls",
+        "description": "Cricket tennis balls, rubber bouncy balls, and lightweight footballs.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Balls/main/msm-Balls.webp"
+      },
+      {
+        "name": "Gift items",
+        "description": "Thoughtful return gifts, mugs, and wrapped gift boxes for weddings and functions.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Gift-items/main/msm-Gift%20items.webp"
+      },
+      {
+        "name": "Birthday decorations",
+        "description": "Balloons, foil banners, candles, and party backdrop kits for celebrations.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm-Birthday-decorations/main/Screenshot%202026-12-02%20074417.png"
+      }
+    ]
+  },
+  {
+    "category": "Home Decor & Pooja Items",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-God%20idols%20and%20statues.png",
+    "items": [
+      {
+        "name": "God idols and statues",
+        "description": "Traditional brass and resin Ganesha, Lakshmi, Murugan, and Krishna idols for home pooja.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-God%20idols%20and%20statues.png"
+      },
+      {
+        "name": "Photo frames",
+        "description": "Classic wooden and metallic photo frames in single and collage formats.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-Photo%20frames.png"
+      },
+      {
+        "name": "Artificial flowers",
+        "description": "Vibrant marigold garlands, rose bouquets, and tabletop floral arrangements.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-Artificial%20flowers.png"
+      },
+      {
+        "name": "Showpieces",
+        "description": "Elegant living-room shelf showpieces and traditional brass accents.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-Showpieces.png"
+      },
+      {
+        "name": "Key chains",
+        "description": "Metallic, devotional, and novelty keychains for home, bike, and car keys.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-Key%20chains.png"
+      },
+      {
+        "name": "Decorative metal frames",
+        "description": "Modern gold and matte-black geometric metal wall art frames.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm2/main/msm-Decorative%20metal%20frames.png"
+      }
+    ]
+  },
+  {
+    "category": "Textiles",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-towels.png",
+    "items": [
+      {
+        "name": "Towels",
+        "description": "Soft, high-absorbency cotton bath towels and hand towels in assorted colors.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-towels.png"
+      },
+      {
+        "name": "Lungis and checked cloth",
+        "description": "Authentic breathable Tamil Nadu cotton lungis and traditional checked cloth.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-Lungis%20and%20checked%20cloth.png"
+      },
+      {
+        "name": "Floor mats",
+        "description": "Anti-slip woven cotton and microfiber mats for bedrooms and hallways.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-Floor%20mats.png"
+      },
+      {
+        "name": "Doormats",
+        "description": "Heavy-duty coir and rubber welcome doormats built to trap dust.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-Doormats.png"
+      },
+      {
+        "name": "Carpets",
+        "description": "Patterned living-room dhurries and soft carpets in multiple room sizes.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm3/main/msm-Carpets.png"
+      }
+    ]
+  },
+  {
+    "category": "Bags",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm4/main/msm-Office%20bags.png",
+    "items": [
+      {
+        "name": "Jute shopping bags",
+        "description": "Eco-friendly reusable woven jute grocery and lunch tote bags.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm4/main/msm-Jute%20shopping%20bags.png"
+      },
+      {
+        "name": "Laptop bags",
+        "description": "Padded multi-compartment backpacks protecting laptops and daily accessories.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm4/main/msm-Laptop%20bags.png"
+      },
+      {
+        "name": "Office bags",
+        "description": "Structured executive messenger and briefcase bags for daily commute.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm4/main/msm-Office%20bags.png"
+      },
+      {
+        "name": "Handbags",
+        "description": "Stylish everyday women's handbags and shoulder totes with secure zips.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm4/main/msm-Handbags.png"
+      }
+    ]
+  },
+  {
+    "category": "Cleaning Supplies",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Brooms.png",
+    "items": [
+      {
+        "name": "Brooms",
+        "description": "Soft grass phool jhadu brooms and sturdy coconut-stick yard brooms.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Brooms.png"
+      },
+      {
+        "name": "Mops",
+        "description": "360-degree spin mops, refill heads, and flat floor wipers for effortless cleaning.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Mops.png"
+      },
+      {
+        "name": "Scrub pads",
+        "description": "Heavy-duty green scourers, sponge wipes, and stainless steel scrubbers.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Scrub%20pads.png"
+      },
+      {
+        "name": "Cloth clips",
+        "description": "Strong-grip rust-free laundry clips and hanger pegs for drying clothes.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Cloth%20clips.png"
+      },
+      {
+        "name": "Cleaning accessories",
+        "description": "Dustpans, bathroom brushes, sink plungers, and glass wipers.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm5/main/msm-Cleaning%20accessories.png"
+      }
+    ]
+  },
+  {
+    "category": "Small Kitchen Gadgets & Misc",
+    "categoryImage": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm6/main/msm-Kitchen%20gadgets.png",
+    "items": [
+      {
+        "name": "Kitchen gadgets",
+        "description": "Peelers, graters, tea strainers, whisks, tongs, and handy prep tools.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm6/main/msm-Kitchen%20gadgets.png"
+      },
+      {
+        "name": "Plastic covers",
+        "description": "Food-grade polythene pouches, carry covers, and garbage bag rolls.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm6/main/msm-Plastic%20covers.png"
+      },
+      {
+        "name": "Storage containers",
+        "description": "Modular clear lock-lid fridge and pantry organizer containers.",
+        "image": "https://raw.githubusercontent.com/yoga2262007-dotcom/msm6/main/msm-Storage%20containers.png"
+      }
+    ]
+  },
+  {
+    "category": "Stationery",
+    "categoryImage": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Notebooks.png",
+    "items": [
+      {
+        "name": "Notebooks",
+        "description": "Ruled, unruled, long notebooks, and record notebooks for school, college, and office use.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Notebooks.png"
+      },
+      {
+        "name": "Pens",
+        "description": "Smooth-writing ball pens and gel pens in blue, black, red, and assorted ink packs.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Pens.png"
+      },
+      {
+        "name": "Pencils",
+        "description": "Quality HB writing pencils and vibrant color pencil sets for students and artists.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Pencils.png"
+      },
+      {
+        "name": "Erasers & Sharpeners",
+        "description": "Dust-free soft erasers and durable blade sharpeners for clean everyday writing.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Erasers%20%26%20Sharpeners.png"
+      },
+      {
+        "name": "Geometry boxes",
+        "description": "Complete school geometry instrument boxes with compass, divider, protractor, and scale.",
+        "image": "https://raw.githubusercontent.com/24itl16-ui/msm7/main/msm-Geometry%20boxes.png"
+      }
+    ]
+  },
+  {
+    "category": "Gas Stove Spares",
+    "categoryImage": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Burner.png",
+    "items": [
+      {
+        "name": "Burner",
+        "description": "Brass and aluminium gas stove burners for 2-burner and 3-burner stoves.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Burner.png"
+      },
+      {
+        "name": "Burner stand",
+        "description": "Sturdy gas stove pan support and trivet stands for stable cooking.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Burner%20stand.png"
+      },
+      {
+        "name": "Lighter",
+        "description": "Reliable spark gas lighters for everyday kitchen stove ignition.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Lighter.png"
+      },
+      {
+        "name": "Regulator",
+        "description": "Quality-tested domestic LPG gas cylinder regulators for safe flow control.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Regulator.png"
+      },
+      {
+        "name": "Gas stove pipe",
+        "description": "Flexible LPG rubber and steel-braided gas stove connecting tubes.",
+        "image": "https://raw.githubusercontent.com/gyinfotech360-png/msm/main/msm-Gas%20stove%20pipe.png"
+      }
+    ]
+  }
+]

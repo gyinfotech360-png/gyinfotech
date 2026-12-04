@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#bg)" />
+  <rect x="24" y="24" width="432" height="312" rx="18" fill="none" stroke="#1E40AF" stroke-opacity="0.16" stroke-width="2" />
+  <rect x="196" y="102" width="88" height="6" rx="3" fill="#F5B301" />
+  <text x="240" y="182" text-anchor="middle" font-family="Poppins, Inter, system-ui, sans-serif" font-size="34" font-weight="700" fill="#0B1F4B">Gas Stove Spares</text>
+  <text x="240" y="220" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="500" fill="#1E40AF">MSM Store</text>
+</svg>

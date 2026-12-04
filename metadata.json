@@ -1,0 +1,6 @@
+{
+  "name": "MSM Stores",
+  "description": "MSM Stores — Everything Your Home Needs, Under One Roof. Household essentials, stainless steel vessels, footwear, furniture, toys, textiles, and more in Tamil Nadu, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
